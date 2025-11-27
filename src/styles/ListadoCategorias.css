@@ -1,0 +1,126 @@
+/* Estilos para ListadoCategorias - Material Dashboard */
+
+.listado-categorias {
+  width: 100%;
+}
+
+.listado-categorias h2 {
+  font-size: 18px;
+  color: #344767;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.cargando-mini {
+  text-align: center;
+  padding: 20px;
+  color: #7b809a;
+  font-size: 14px;
+}
+
+.error-mini {
+  color: #dc3545;
+  padding: 12px;
+  background: #fff5f5;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.sin-datos {
+  text-align: center;
+  padding: 40px 20px;
+  color: #7b809a;
+  background: #f8f9fa;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.tabla-contenedor {
+  overflow-x: auto;
+  border-radius: 8px;
+}
+
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabla thead {
+  background: linear-gradient(195deg, #42424a 0%, #191919 100%);
+}
+
+.tabla thead th {
+  padding: 14px 16px;
+  text-align: left;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.tabla tbody tr {
+  border-bottom: 1px solid #f0f2f5;
+  transition: background 0.2s ease;
+}
+
+.tabla tbody tr:hover {
+  background: #f8f9fa;
+}
+
+.tabla tbody td {
+  padding: 14px 16px;
+  color: #344767;
+  font-size: 14px;
+}
+
+.btn-eliminar {
+  background: linear-gradient(195deg, #EF5350 0%, #E53935 100%);
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+
+.btn-eliminar:hover {
+  box-shadow: 0 4px 12px rgba(229, 57, 53, 0.4);
+  transform: translateY(-1px);
+}
+
+.btn-recargar {
+  background: linear-gradient(195deg, #49a3f1 0%, #1A73E8 100%);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 20px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.btn-recargar:hover {
+  box-shadow: 0 4px 12px rgba(26, 115, 232, 0.4);
+  transform: translateY(-1px);
+}
+
+/* Modo compacto */
+.listado-categorias.compact .tabla thead th {
+  padding: 10px 12px;
+  font-size: 11px;
+}
+
+.listado-categorias.compact .tabla tbody td {
+  padding: 10px 12px;
+  font-size: 13px;
+}
+
+.listado-categorias.compact .btn-eliminar {
+  padding: 4px 10px;
+  font-size: 11px;
+}
